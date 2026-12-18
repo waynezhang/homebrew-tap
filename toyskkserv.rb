@@ -5,21 +5,21 @@
 class Toyskkserv < Formula
   desc "A toy SKK skkseev. Just made this for fun."
   homepage "https://github.com/waynezhang/toyskkserv"
-  version "1.0.8"
+  version "1.0.9"
   license "MIT License"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/waynezhang/toyskkserv/releases/download/v1.0.8/toyskkserv_Darwin_x86_64.tar.gz"
-      sha256 "2d6445669d19fa2e628d95d2b23dbcb839d4196cd27826b605dfb9b79118d8a1"
+      url "https://github.com/waynezhang/toyskkserv/releases/download/v1.0.9/toyskkserv_Darwin_x86_64.tar.gz"
+      sha256 "393f8e6b66ee49d1d0b2413a33d81ecd457fc8f76372f464e7ff3aad595e4329"
 
       define_method(:install) do
         bin.install "toyskkserv"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/waynezhang/toyskkserv/releases/download/v1.0.8/toyskkserv_Darwin_arm64.tar.gz"
-      sha256 "977c25f3722d84a08d1429097f5e9e0d8f07bdd14eb1a36ebced8bf0a294e5a8"
+      url "https://github.com/waynezhang/toyskkserv/releases/download/v1.0.9/toyskkserv_Darwin_arm64.tar.gz"
+      sha256 "57ec8a68a4956a573bf2c5a04acc1f8e08af11bfb08ecdf2a7edfaf2d64c7d80"
 
       define_method(:install) do
         bin.install "toyskkserv"
@@ -29,15 +29,15 @@ class Toyskkserv < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/waynezhang/toyskkserv/releases/download/v1.0.8/toyskkserv_Linux_x86_64.tar.gz"
-      sha256 "5bb7645c024b028c99a0cf5a57956f738a302b5417fae2202bc86f3c0498e50b"
+      url "https://github.com/waynezhang/toyskkserv/releases/download/v1.0.9/toyskkserv_Linux_x86_64.tar.gz"
+      sha256 "57cdb29bec2b648a669a69f4e610f475975947b7690599f64fed171ee5487a7b"
       define_method(:install) do
         bin.install "toyskkserv"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/waynezhang/toyskkserv/releases/download/v1.0.8/toyskkserv_Linux_arm64.tar.gz"
-      sha256 "f274f7b21449496f86b77b00d80e0fc0cb8dda5dd4223450edc1f70dfe5f8577"
+      url "https://github.com/waynezhang/toyskkserv/releases/download/v1.0.9/toyskkserv_Linux_arm64.tar.gz"
+      sha256 "7b3fbcdf1ab4dddb5baaa651b0e4b224c7b0500d4d03b2faaab8934f5d102d74"
       define_method(:install) do
         bin.install "toyskkserv"
       end
